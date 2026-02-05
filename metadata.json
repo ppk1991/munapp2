@@ -1,0 +1,8 @@
+{
+  "name": "MUNAPP - Municipal Services Portal",
+  "description": "A comprehensive municipal services application for Chișinău citizens, featuring digital card management, service discovery, payment integration, and case tracking.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
